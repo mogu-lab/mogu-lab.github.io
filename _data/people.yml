@@ -57,6 +57,18 @@
       site: http://www.linkedin.com/in/ivywang123
       image: /assets/img/people/placeholder04.png
       coadvisor: Prof. Gadiraju
+    - name: Yulduz (Felicia) Saidahmadova '30
+      pronouns: she/her
+      title: Prospective Computer Science Major
+      affiliation: Wellesley College
+      site: https://www.linkedin.com/in/yulduz-saidahmadova/
+      image: /assets/img/people/yulduz-saidahmadova.png
+    - name: Elaine Wachera '30
+      pronouns: she/her
+      title: Computer Science Major
+      affiliation: Wellesley College
+      site: 
+      image: /assets/img/people/placeholder02.png
       
 - section: "Current Collaborators"
   members:
