@@ -25,7 +25,7 @@
       affiliation: Wellesley College
       site: https://www.linkedin.com/in/happy-melisa-3aaa39268/
       image: /assets/img/people/placeholder01.png      
-      coadvisor: Prof. Gadiraju
+      coadvisor: Vinitha Gadiraju
     - name: Kailyn Lau '28
       pronouns: she/they
       title: CS and DS Double Major
@@ -56,7 +56,7 @@
       affiliation: Wellesley College
       site: http://www.linkedin.com/in/ivywang123
       image: /assets/img/people/placeholder04.png
-      coadvisor: Prof. Gadiraju
+      coadvisor: Vinitha Gadiraju
     - name: Yulduz (Felicia) Saidahmadova '30
       pronouns: she/her
       title: Prospective Computer Science Major
@@ -69,6 +69,13 @@
       affiliation: Wellesley College
       site: 
       image: /assets/img/people/placeholder02.png
+    - name: Cottons Kaka '29
+      pronouns: she/her
+      title: Computer Science Major
+      affiliation: Wellesley College
+      site: https://www.linkedin.com/in/cottons-kaka-/
+      image: /assets/img/people/cottons-kaka.png      
+      coadvisor: Weiwei Pan
       
 - section: "Current Collaborators"
   members:
