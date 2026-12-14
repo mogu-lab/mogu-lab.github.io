@@ -149,7 +149,7 @@ By asking these questions, you allow the individual not to just center their pai
 You may find the following readings helpful in addition:
 * Words matter. Learning how to talk about suicide in a hopeful, respectful way has the power to save lives. [[link](https://www.camh.ca/-/media/files/words-matter-suicide-language-guide.pdf)]
 * Language matters: how should we talk about suicide? [[link](https://www.nationalelfservice.net/mental-health/suicide/language-matters-how-should-we-talk-about-suicide/)]
-
+* Words matter: the Royal College of Psychiatrists' position statement on personality disorder. [link](https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366(20)30126-7/fulltext)
 
 
 <br/>
