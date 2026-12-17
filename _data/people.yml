@@ -132,4 +132,10 @@
       title: PhD Candidate and Clinical Psychology Intern
       affiliation: Harvard University and Cambridge Health Alliance
       site: https://scholar.google.com/citations?hl=en&user=SNIQ2pIAAAAJ&view_op=list_works&sortby=pubdate
-      image: /assets/img/people/franckie.png      
+      image: /assets/img/people/franckie.png   
+    - name: Hiwot Belay Tadesse
+      pronouns: she/her
+      title: PhD Candidate
+      affiliation: Harvard University
+      site: https://hiwotbelaytadesse.com
+      image: /assets/img/people/hiwot-belay.png       
